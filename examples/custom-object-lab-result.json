@@ -1,0 +1,17 @@
+{
+  "objectType": "service_records",
+  "properties": {
+    "record_type": "lab_panel",
+    "completed_date": "2026-05-28",
+    "status": "completed",
+    "internal_record_id": "REC-xyz789",
+    "reviewed": "true"
+  },
+  "associations": [
+    {
+      "to": { "id": "CONTACT_ID_PLACEHOLDER" },
+      "types": [{ "associationCategory": "USER_DEFINED", "associationTypeId": 0 }]
+    }
+  ],
+  "_note": "Replace objectType and associationTypeId with your portal's schema from GET /crm/v3/schemas and association labels API"
+}

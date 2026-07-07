@@ -1,0 +1,17 @@
+{
+  "properties": {
+    "subject": "Cannot schedule appointment",
+    "content": "User reports no available appointment slots at preferred location.",
+    "hs_pipeline": "0",
+    "hs_pipeline_stage": "1",
+    "hs_ticket_priority": "MEDIUM",
+    "ticket_category": "scheduling",
+    "service_tier": "premium"
+  },
+  "associations": [
+    {
+      "to": { "id": "CONTACT_ID_PLACEHOLDER" },
+      "types": [{ "associationCategory": "HUBSPOT_DEFINED", "associationTypeId": 16 }]
+    }
+  ]
+}

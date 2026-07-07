@@ -1,0 +1,18 @@
+{
+  "idProperty": "email",
+  "id": "jane.doe@example.com",
+  "properties": {
+    "email": "jane.doe@example.com",
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "phone": "+19165550100",
+    "lifecyclestage": "customer",
+    "internal_record_id": "REC-8f3a2b",
+    "service_tier": "premium",
+    "account_status": "active",
+    "preferred_location": "Sacramento",
+    "last_app_login": "2026-06-01",
+    "last_sync_date": "2026-05-28",
+    "health_assessment_completed": "true"
+  }
+}

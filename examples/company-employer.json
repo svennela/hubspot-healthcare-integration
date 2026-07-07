@@ -1,0 +1,12 @@
+{
+  "properties": {
+    "name": "Acme Health Partners",
+    "domain": "acme.com",
+    "organization_type": "partner",
+    "enrolled_count": "450",
+    "agreement_start_date": "2026-01-01",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "San Francisco",
+    "state": "CA"
+  }
+}

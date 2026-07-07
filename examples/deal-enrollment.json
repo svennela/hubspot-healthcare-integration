@@ -1,0 +1,17 @@
+{
+  "properties": {
+    "dealname": "Jane Doe — Premium Plan",
+    "pipeline": "default",
+    "dealstage": "enrolled",
+    "amount": "299.00",
+    "closedate": "2026-06-15",
+    "plan_type": "annual_premium",
+    "internal_subscription_id": "SUB-abc123"
+  },
+  "associations": [
+    {
+      "to": { "id": "CONTACT_ID_PLACEHOLDER" },
+      "types": [{ "associationCategory": "HUBSPOT_DEFINED", "associationTypeId": 3 }]
+    }
+  ]
+}
